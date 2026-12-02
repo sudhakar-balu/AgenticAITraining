@@ -1,0 +1,12 @@
+{
+	"servers": {
+		"DatabaseServer": {
+			"type": "stdio",
+			"command": "C:\\BOA\\.venv\\Scripts\\python.exe",
+			"args": [
+				"C:\\BOA\\03-databaseserver.py"
+			]
+		}
+	},
+	"inputs": []
+}
